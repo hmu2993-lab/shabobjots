@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shabobjots Buttar Chicken Buttar Burgers</title>
+<meta name="claude:search" content="A burger shop website for Shabobjots Buttar Chicken Buttar Burgers, with a sample menu and an order tally. Visitors add burgers, sides and drinks to see a total. Goofy Indian truck-art styling with a googly-eyed burger.">
+<link href="https://fonts.googleapis.com/css2?family=Modak&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* Indian truck art: all greens: lime, leaf, emerald, painted borders, goofy burger */
+:root{--butter:#c5ea4a;--cream:#f3fae6;--night:#072414;--gravy:#146c2e;--char:#0d2b18;--leaf:#0f8a6a;--display:'Modak',Georgia,serif;--body:'DM Sans',system-ui,sans-serif;color-scheme:light}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--night) radial-gradient(circle,#c5ea4a1f 2px,transparent 3px) 0 0/26px 26px;color:var(--char);font:16px/1.55 var(--body);overflow-x:hidden}
+h1,h2{font-family:var(--display);font-weight:400;line-height:1.1;text-wrap:balance}
+h2{font-size:2rem;color:var(--gravy);margin-bottom:16px}
+.wrap{max-width:960px;margin:auto;padding:0 20px}
+section{padding:48px 0}
+a:focus-visible,button:focus-visible{outline:3px solid var(--leaf);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+h2{font-size:2.6rem}
+.truck{height:22px;background:repeating-linear-gradient(135deg,var(--gravy) 0 18px,var(--butter) 18px 36px,var(--leaf) 36px 54px,#7bc043 54px 72px);border-block:3px solid var(--char)}
+.wiggle{animation:wiggle 2.4s ease-in-out infinite;transform-origin:50% 90%}
+@keyframes wiggle{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(4deg) translateY(-10px)}}
+.ticker{overflow:hidden;white-space:nowrap;background:var(--butter);color:var(--char);font:1.2rem var(--display);padding:8px 0;transform:rotate(-1.5deg) scale(1.03)}
+.ticker span{display:inline-block;animation:run 22s linear infinite}
+@keyframes run{to{transform:translateX(-50%)}}
+#menu,#order{color:var(--cream)}
+#menu h2,#order h2{color:var(--butter);text-shadow:4px 4px 0 var(--leaf)}
+</style>
+</head>
+<body>
+<style>
+header{background:repeating-conic-gradient(from 0deg at 75% 55%,#d4f56a 0 9deg,var(--butter) 9deg 18deg)}
+nav{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-top:14px;font-weight:700}
+nav a{color:var(--char);text-decoration:none;margin-left:16px}
+.hero{display:flex;flex-wrap:wrap;align-items:center;gap:24px;padding:36px 0 44px}
+.hero>div{flex:1 1 320px}
+h1{font-size:clamp(3rem,11vw,5.4rem);color:var(--gravy);text-shadow:3px 3px 0 var(--cream),6px 6px 0 var(--leaf)}
+h1 small{display:block;font-size:.5em;color:var(--char)}
+.hero p{margin:16px 0 22px;max-width:40ch;font-size:1.1rem}
+.btn{display:inline-block;background:var(--gravy);color:var(--cream);border:0;border-radius:999px;padding:12px 24px;font:700 1rem var(--body);text-decoration:none;cursor:pointer}
+.hero svg{flex:1 1 260px;max-width:380px;margin:auto}
+</style>
+<div class="truck"></div>
+<header>
+<div class="wrap">
+<nav><span>Shabobjots</span><span><a href="#menu">Menu</a><a href="#order">Order</a><a href="#visit">Visit</a></span></nav>
+<div class="hero">
+<div>
+<h1>Shabobjots <small>Buttar Chicken Buttar Burgers</small></h1>
+<p>Arre wah! Crispy chicken doing a full Bollywood dance in buttar chicken gravy. Your shirt has been warned.</p>
+<a class="btn" href="#menu">Chalo, feed me! 🍔</a>
+</div>
+<svg class="wiggle" viewBox="0 0 300 250" role="img" aria-label="A dancing buttar chicken burger with googly eyes and a moustache">
+<path d="M35 100C40 20 260 20 265 100Z" fill="#d98a2b"/>
+<g fill="#fff8e6"><ellipse cx="100" cy="60" rx="6" ry="3"/><ellipse cx="150" cy="47" rx="6" ry="3"/><ellipse cx="197" cy="63" rx="6" ry="3"/><ellipse cx="135" cy="76" rx="6" ry="3"/></g>
+<path d="M30 108q20-14 40 0t40 0t40 0t40 0t40 0t40 0v14H30Z" fill="#2f6b3a"/>
+<rect x="38" y="118" width="224" height="24" rx="12" fill="#8e3a78"/>
+<rect x="30" y="134" width="240" height="48" rx="24" fill="#a95a18"/>
+<path d="M36 140q20-16 112-10t116 12q4 20-14 18t-20 16q-12 14-20-6t-32-8t-28 20q-16 10-18-14t-30-10t-28 4q-24 4-18-22Z" fill="#e4571f"/>
+<path d="M38 190h224q0 38-40 38H78q-40 0-40-38Z" fill="#d98a2b"/>
+<g fill="#fff" stroke="#0d2b18" stroke-width="3"><circle cx="118" cy="80" r="22"/><circle cx="182" cy="80" r="26"/></g>
+<g fill="#0d2b18"><circle cx="126" cy="86" r="9"/><circle cx="174" cy="72" r="10"/><path d="M150 112c-12-14-38-10-52 4-8 6-18 0-16-8-14 16 6 30 26 24 18-4 30-6 42-12 12 6 24 8 42 12 20 6 40-8 26-24 2 8-8 14-16 8-14-14-40-18-52-4Z"/></g>
+</svg>
+</div>
+</div>
+</header>
+<div class="truck"></div>
+<main>
+<style>
+.note{display:inline-block;border:1px dashed currentColor;border-radius:6px;padding:2px 10px;font-size:.85rem;margin-bottom:16px}
+.items{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:22px}
+.cat{font:1.7rem var(--display);color:var(--butter);margin:34px 0 14px}
+.item{display:flex;flex-direction:column;gap:8px;background:var(--cream);color:var(--char);border:3px solid var(--char);border-radius:22px;padding:18px;box-shadow:7px 7px 0 var(--butter);transform:rotate(-.8deg);transition:transform .15s}
+.item:nth-child(even){transform:rotate(.8deg);box-shadow:7px 7px 0 var(--leaf)}
+.item:hover{transform:rotate(0) scale(1.03)}
+.item .emo{font-size:2.6rem;line-height:1}
+.item h3{font:1.5rem/1.2 var(--display);color:var(--gravy)}
+.item p{flex:1}
+.row{display:flex;justify-content:space-between;align-items:center;font:1.4rem var(--display);font-variant-numeric:tabular-nums}
+.row .btn{padding:7px 18px}
+</style>
+<div class="ticker" aria-hidden="true"><span>★ Buttar lagao, tension bhagao ★ Extra gravy, extra happy ★ Napkin lelo ji ★ ★ Buttar lagao, tension bhagao ★ Extra gravy, extra happy ★ Napkin lelo ji ★ ★ Buttar lagao, tension bhagao ★ Extra gravy, extra happy ★ Napkin lelo ji ★ ★ Buttar lagao, tension bhagao ★ Extra gravy, extra happy ★ Napkin lelo ji ★ </span></div>
+<section id="menu" class="wrap">
+<h2>The Menu</h2>
+<span class="note">Sample menu and prices (AUD)</span>
+<div id="items"></div>
+</section>
+<style>
+#order{border-top:4px dashed var(--butter)}
+#lines{list-style:none;max-width:460px}
+#lines li{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid #f3fae640}
+#lines button{background:none;border:1px solid currentColor;border-radius:8px;width:32px;margin-left:10px;cursor:pointer;color:inherit}
+#total{font:1.6rem var(--display);margin:14px 0}
+#pay{max-width:460px;border:3px dashed var(--butter);border-radius:22px;padding:18px;margin-top:20px}
+#pay h3{font:1.6rem var(--display);color:var(--butter)}
+#methods{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}
+#methods .btn{background:var(--butter);color:var(--char)}
+#paid{font:1.4rem var(--display)}
+</style>
+<section id="order" class="wrap">
+<h2>Your tummy's wishlist</h2>
+<ul id="lines"></ul>
+<p id="total" aria-live="polite"></p>
+<div id="pay">
+<h3>Pay here</h3>
+<p><b>Card only.</b></p>
+<div id="methods"><button class="btn" data-pay="card">Pay by card</button></div>
+<p id="paid" role="status"></p>
+</div>
+</section>
+<style>
+#visit{background:var(--char);color:var(--cream)}
+#visit h2{color:var(--butter)}
+</style>
+<section id="visit">
+<div class="wrap">
+<h2>Aao ji, come hungry!</h2>
+<p><b>Address:</b> [add your address]<br><b>Hours:</b> [add your opening hours]<br><b>Phone:</b> [add your number]</p>
+</div>
+</section>
+</main>
+<script>
+const menu=[
+["The Original Buttar","The classic. Crispy thigh, buttar chicken gravy, pickled onion, coriander. Simple, saucy, superstar.",15],
+["Double Buttar Trouble","Two chickens' worth of drama, extra gravy, cheese. Nap included in spirit.",19],
+["Paneer Buttar","Crumbed paneer, same gravy, mint slaw. Vegetarian and very proud of it.",15],
+["Buttar on Fire","The classic plus green chilli and chilli mayo. Oh, the heat!",16],
+["Masala Chips","Hot chips wearing masala like it's wedding season.",7],
+["Gravy Loaded Chips","Chips that went swimming in gravy and refuse to come out.",11],
+["Mango Lassi","Your fire brigade in a glass.",7],
+["Masala Soda","Fizzy, salty, spicy. Burp responsibly.",5],
+["Naan-Stop Stacker","Buttar chicken stuffed between two garlic naans. No brakes.",18],
+["Tikka Boom Boom","Smoky chicken tikka, mint chutney, crunchy onion.",17],
+["Potato Can Do It","Crispy potato patty, tamarind chutney, big self-belief. Vegetarian.",13],
+["Face the Samosa","A whole samosa smooshed inside a bun. Face your destiny. Vegetarian.",14],
+["Pakora Party","Crunchy onion fritters that arrived with no invitation.",9],
+["Yoghurt Saviour","Cool cucumber yoghurt for mouths on fire.",4],
+["Better Late Than Never Garlic Naan","Hot garlic naan, dripping with buttar.",6],
+["Tea-riffic Chai","Spiced milk tea so good you will say it twice.",5],
+["Gulab Jamun Jumpers","Three syrupy balls of pure happiness.",8],
+["Chill-Out Kulfi","Pistachio ice cream on a stick. Instant cool-down.",7],
+["Shabob Super Spicy Boom","Buttar chicken burger with green chilli, chilli mayo and fiery gravy. Say goodbye to your eyebrows.",18],
+["Vikas Green Chilli Loaded Fries","Hot fries buried in buttar chicken gravy, cheese and a mountain of green chilli.",13]];
+const emo="🍔 🤯 🧀 🌶️ 🍟 🏊 🥭 🥤 🫓 💥 🥔 🔺 🎉 🥒 🧈 ☕ 🟤 🍦 💣 🌶️".split(" ");
+const groups=[["Buttar burgers",[18,0,1,2,3,8,9,10,11]],["Tangy sides",[19,4,5,12,13,14]],["Drinks and sweets",[6,7,15,16,17]]];
+let cart=(window.claude?.hot?.data?.cart)||{};
+const $=id=>document.getElementById(id);
+$("items").innerHTML=groups.map(([name,ids])=>`<h3 class="cat">${name}</h3><div class="items">${ids.map(i=>{const m=menu[i];return `<article class="item"><span class="emo" aria-hidden="true">${emo[i]}</span><h3>${m[0]}</h3><p>${m[1]}</p><div class="row"><span>$${m[2]}</span><button class="btn" data-add="${i}" aria-label="Add ${m[0]}">Add</button></div></article>`}).join("")}</div>`).join("");
+function draw(){
+  const keys=Object.keys(cart);
+  $("lines").innerHTML=keys.length?keys.map(i=>`<li><span>${cart[i]} × ${menu[i][0]}</span><span>$${cart[i]*menu[i][2]}<button data-sub="${i}" aria-label="Remove one ${menu[i][0]}">−</button></span></li>`).join(""):"<li>Khaali plate! Your tummy is filing a complaint.</li>";
+  $("total").textContent="Total: $"+keys.reduce((s,i)=>s+cart[i]*menu[i][2],0);
+}
+document.addEventListener("click",e=>{
+  const m=e.target.dataset.pay;
+  if(m){
+    const t=$("total").textContent.replace("Total: ","");
+    $("paid").innerHTML=Object.keys(cart).length?`✅ Payment accepted! ${t}<small style="display:block;font:.8rem var(--body)">Nothing was charged.</small>`:"Add some food first, then pay.";
+    cart={};draw();return;
+  }
+  if(e.target.dataset.add!==undefined||e.target.dataset.sub!==undefined)$("paid").textContent="";
+  const a=e.target.dataset.add,s=e.target.dataset.sub;
+  if(a!==undefined){cart[a]=(cart[a]||0)+1;e.target.textContent="Wah!";setTimeout(()=>e.target.textContent="Add",800)}
+  if(s!==undefined&&--cart[s]<1)delete cart[s];
+  draw();
+});
+window.claude?.hot?.snapshot?.(()=>({cart}));
+draw();
+</script>
+</body>
+</html>
